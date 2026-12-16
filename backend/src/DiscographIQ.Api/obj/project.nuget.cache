@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "cPfhc8rkaDc=",
+  "success": true,
+  "projectFilePath": "/home/luan/Documentos/Repo/discographiq/backend/src/DiscographIQ.Api/DiscographIQ.Api.csproj",
+  "expectedPackageFiles": [
+    "/home/luan/.nuget/packages/microsoft.aspnetcore.openapi/11.0.1/microsoft.aspnetcore.openapi.11.0.1.nupkg.sha512",
+    "/home/luan/.nuget/packages/microsoft.openapi/3.11.0/microsoft.openapi.3.11.0.nupkg.sha512"
+  ],
+  "logs": []
+}

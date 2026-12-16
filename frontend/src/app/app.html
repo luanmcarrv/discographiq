@@ -1,0 +1,28 @@
+<main class="container">
+  <section class="card">
+    <span class="label">MUSIC CATALOG & ANALYTICS</span>
+
+    <h1>DiscographIQ</h1>
+
+    <p>
+      Plataforma de catalogação e análise musical.
+    </p>
+
+    @if (apiInfo(); as info) {
+      <div class="status">
+        <span class="indicator"></span>
+        API conectada
+      </div>
+
+      <div class="details">
+        <p>{{ info.name }}</p>
+        <p>Versão: {{ info.version }}</p>
+        <p>Status: {{ info.status }}</p>
+      </div>
+    } @else if (error()) {
+      <p class="error">{{ error() }}</p>
+    } @else {
+      <p>Conectando à API...</p>
+    }
+  </section>
+</main>

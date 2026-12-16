@@ -1,0 +1,33 @@
+
+# .NET
+**/bin/
+**/obj/
+**/TestResults/
+*.user
+*.suo
+
+# Angular
+**/node_modules/
+**/dist/
+**/.angular/
+**/coverage/
+
+# IDEs
+.vs/
+.idea/
+.vscode/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Local configuration
+appsettings.Local.json
+
+# Logs
+*.log
+
+# Operating systems
+.DS_Store
+Thumbs.db

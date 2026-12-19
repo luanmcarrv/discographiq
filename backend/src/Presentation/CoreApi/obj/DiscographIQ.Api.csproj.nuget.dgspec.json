@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/home/luan/Documentos/Repo/discographiq/backend/src/DiscographIQ.Api/DiscographIQ.Api.csproj": {}
+    "/home/luan/Documentos/Repo/discographiq/backend/src/Presentation/CoreApi/DiscographIQ.Api.csproj": {}
   },
   "projects": {
-    "/home/luan/Documentos/Repo/discographiq/backend/src/DiscographIQ.Api/DiscographIQ.Api.csproj": {
+    "/home/luan/Documentos/Repo/discographiq/backend/src/Presentation/CoreApi/DiscographIQ.Api.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/luan/Documentos/Repo/discographiq/backend/src/DiscographIQ.Api/DiscographIQ.Api.csproj",
+        "projectUniqueName": "/home/luan/Documentos/Repo/discographiq/backend/src/Presentation/CoreApi/DiscographIQ.Api.csproj",
         "projectName": "DiscographIQ.Api",
-        "projectPath": "/home/luan/Documentos/Repo/discographiq/backend/src/DiscographIQ.Api/DiscographIQ.Api.csproj",
+        "projectPath": "/home/luan/Documentos/Repo/discographiq/backend/src/Presentation/CoreApi/DiscographIQ.Api.csproj",
         "packagesPath": "/home/luan/.nuget/packages/",
-        "outputPath": "/home/luan/Documentos/Repo/discographiq/backend/src/DiscographIQ.Api/obj/",
+        "outputPath": "/home/luan/Documentos/Repo/discographiq/backend/src/Presentation/CoreApi/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/luan/.nuget/NuGet/NuGet.Config"
@@ -70,7 +70,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/home/luan/.dotnet/sdk/11.0.101/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "/home/luan/.local/share/dotnetup/dotnet/sdk/11.0.101/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,11.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,11.0.32767]",

@@ -1,5 +1,5 @@
 <Solution>
-  <Folder Name="/src/">
-    <Project Path="src/DiscographIQ.Api/DiscographIQ.Api.csproj" />
+  <Folder Name="/src/Presentation/">
+    <Project Path="src/Presentation/CoreApi/DiscographIQ.Api.csproj" />
   </Folder>
 </Solution>

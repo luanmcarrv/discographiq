@@ -7,7 +7,14 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="11.0.1" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <ProjectReference Include="../../Application/DiscographIQ.Application.csproj" />
+    <ProjectReference Include="../../Application.Abstractions/DiscographIQ.Application.Abstractions.csproj" />
+    <ProjectReference Include="../../Infrastructure/DiscographIQ.Infrastructure.csproj" />
   </ItemGroup>
 
 </Project>
